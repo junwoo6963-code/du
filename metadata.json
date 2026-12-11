@@ -1,0 +1,6 @@
+{
+  "name": "잔디밭 두더지 잡기",
+  "description": "닉네임을 입력하고 10초 동안 0.8초마다 나타나는 두더지를 잡아 Top 3 랭킹에 도전하는 단일 HTML 아케이드 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
